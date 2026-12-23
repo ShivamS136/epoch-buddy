@@ -33,7 +33,7 @@ We do **not** send:
 
 You can disable analytics at any time from the **Settings** screen in the extension popup. The setting takes effect immediately.
 
-The demo page at [/demo.html](https://shivams136.github.io/epoch-buddy/demo.html) uses the same anonymous analytics via Google's standard `gtag.js`; you can disable it using the "Disable analytics" link in the footer. The demo also honors the browser's Do-Not-Track signal.
+The demo page at [/demo.html](https://epochbuddy.com/demo.html) uses the same anonymous analytics via Google's standard `gtag.js`; you can disable it using the "Disable analytics" link in the footer. The demo also honors the browser's Do-Not-Track signal.
 
 Analytics data is processed by Google under [Google's privacy policy](https://policies.google.com/privacy).
 

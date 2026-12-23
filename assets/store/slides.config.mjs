@@ -38,7 +38,7 @@ export const slides = [
       { icon: "cursor", color: "blue", title: "Double-click any epoch", desc: "Plain text, inputs & text areas" },
       { icon: "window", color: "teal", title: "Inline popup", desc: "Reads instantly, no tab switching" },
       { icon: "moon", color: "purple", title: "Color Themes", desc: "Intelligent color themes with dark mode." },
-      { icon: "lock", color: "green", title: "Runs offline", desc: "Data never leaves your device" },
+      { icon: "lock", color: "green", title: "Runs offline", desc: "Conversions stay on your device" },
     ],
     devices: [
       {
@@ -247,7 +247,7 @@ export const slides = [
         bend: 0.26,
       },
     ],
-    footer: ["No accounts · no data leaves your browser · open source on GitHub"],
+    footer: ["No accounts · conversions stay in your browser · open source on GitHub"],
   },
   {
     id: "promo-marquee",
